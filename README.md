@@ -1,4 +1,4 @@
-# Trees and a Multilayer Perceptron on Tabular Data
+# Trees vs Multilayer Perceptron on Tabular Data
 
 A small-scale, partial reproduction of Grinsztajn, Oyallon and Varoquaux (NeurIPS 2022), "Why do tree-based models still outperform deep learning on typical tabular data?"
 
