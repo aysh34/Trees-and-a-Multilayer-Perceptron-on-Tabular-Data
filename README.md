@@ -78,7 +78,7 @@ Mean Brier, lower is better.
 | RandomForest | 0.145 | 0.122 | 0.125 |
 | MLP | 0.170 | 0.154 | 0.154 |
 
-Isotonic calibration fixes RandomForest most.
+Isotonic calibration fixes RandomForest the most.
 
 ### MAPIE conformal, Phase 5
 
@@ -97,7 +97,7 @@ Open the notebook in Google Colab and run all cells. The notebook installs optun
 
 ## Limits
 
-- 10 datasets, not 45
+- 10 datasets
 - 4 models
 - 20 tuning trials per model
 - Optuna has no fixed seed, so tuned numbers vary slightly between runs. The top three tree models are within 0.004 of each other in all runs.
